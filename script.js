@@ -1,3 +1,4 @@
+/* jshint esversion: 6 */
 // ==========================================================
 // Sweet Crumbs JavaScript
 // HTML = what is on the page. CSS = how it looks. JavaScript = what it DOES.
